@@ -250,6 +250,7 @@ If you find our survey is useful in your research or applications, please consid
 - [Evaluating Large Language Models as Agents in the Clinic](https://www.nature.com/articles/s41746-024-01083-y), **_npj Digital Medicine_**, 2024.
 - [Exploring LLM-based Data Annotation Strategies for Medical Dialogue Preference Alignment](https://arxiv.org/pdf/2410.04112), **_arXiv_**, 2024.
 - [Generalization in Healthcare AI: Evaluation of a Clinical LLM](https://arxiv.org/abs/2402.10965), **_arXiv_**, 2024.
+- [HealthBench: Evaluating Large Language Models Towards Improved Human Health](https://arxiv.org/abs/2505.08775), **_arXiv_**, 2025.
 - [Improving Clinical Documentation with AI: A Comparative Study of Sporo AI Scribe and GPT-4o mini](https://arxiv.org/pdf/2410.15528), **_arXiv_**, 2024.
 - [How generative AI voice agents will transform medicine](https://www.nature.com/articles/s41746-025-01776-y), **_npj Digital Medicine_**, 2025.
 - [How Well Can Modern LLMs Act as Agent Cores in Radiology Environments?](https://arxiv.org/abs/2412.09529), **_arXiv_**, 2025.
